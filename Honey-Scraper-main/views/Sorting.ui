@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>600</width>
+    <height>400</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>600</width>
+    <height>400</height>
+   </size>
+  </property>
+  <property name="sizeIncrement">
+   <size>
+    <width>0</width>
+    <height>0</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Sorting</string>
+  </property>
+  <property name="accessibleName">
+   <string/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">color:rgb(255,150,0);
+background: rgb(60,60,60);</string>
+  </property>
+  <widget class="QComboBox" name="columnComboBox">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>40</y>
+     <width>111</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox{
+background-color: rgb(57,59,61); 
+color:rgb(255,150,0);
+border-radius: 2px;
+padding:10px; 
+}
+QComboBox:drop-down
+{
+border :0px;
+background:rgb(65,65,65);
+}
+QComboBox:drop-down:hover
+{
+background:rgb(85,85,85);
+}
+QComboBox:drop-down:pressed
+{
+background:rgb(105,105,105);
+}
+QListView{
+background-color: rgb(57,59,61); 
+color:whitesmoke;
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string>identifier</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>title</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>by</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>topics</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>collections</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>description</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>year</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>views</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QComboBox" name="orderComboBox">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>100</y>
+     <width>111</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox{
+background-color: rgb(57,59,61); 
+color:rgb(255,150,0);;
+border-radius: 2px;
+padding: 10px;
+}
+QComboBox:drop-down
+{
+border :0px;
+background:rgb(65,65,65);
+}
+QComboBox:drop-down:hover
+{
+background:rgb(85,85,85);
+}
+QComboBox:drop-down:pressed
+{
+background:rgb(105,105,105);
+}
+QListView{
+background-color: rgb(57,59,61); 
+color:whitesmoke;
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string>Asc</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Desc</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QPushButton" name="CancelButton">
+   <property name="geometry">
+    <rect>
+     <x>470</x>
+     <y>320</y>
+     <width>81</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>Cancel</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="AddLevel">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>190</y>
+     <width>130</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>130</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>Add Level</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="DeleteLevel">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>270</y>
+     <width>130</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>130</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>Delete Level</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>30</y>
+     <width>381</width>
+     <height>231</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="ApplyButton">
+   <property name="geometry">
+    <rect>
+     <x>350</x>
+     <y>320</y>
+     <width>91</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>Apply</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AdvancedSearch</class>
+ <widget class="QDialog" name="AdvancedSearch">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>375</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>600</width>
+    <height>375</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>600</width>
+    <height>375</height>
+   </size>
+  </property>
+  <property name="font">
+   <font>
+    <family>Sitka Small</family>
+    <pointsize>16</pointsize>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="toolTip">
+   <string>Enter the 2nd value for operation</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">color:rgb(255,150,0);
+background: rgb(60,60,60);</string>
+  </property>
+  <widget class="QLineEdit" name="stringLineEdit">
+   <property name="geometry">
+    <rect>
+     <x>440</x>
+     <y>60</y>
+     <width>121</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>0</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>16777215</width>
+     <height>16777215</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="toolTip">
+    <string>Enter the value for operation</string>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#FF2D3232;
+border:1px solid black;
+color:WhiteSmoke;</string>
+   </property>
+   <property name="placeholderText">
+    <string>Enter to Search...</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="OperatorColumnBox">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>50</y>
+     <width>130</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>130</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="toolTip">
+    <string>Operation for composition</string>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox{
+background-color: rgb(57,59,61); 
+color:rgb(255,150,0);
+border-radius: 2px;
+padding:10px; 
+}
+QComboBox:drop-down
+{
+border :0px;
+background:rgb(65,65,65);
+}
+QComboBox:drop-down:hover
+{
+background:rgb(85,85,85);
+}
+QComboBox:drop-down:pressed
+{
+background:rgb(105,105,105);
+}
+QListView{
+background-color: rgb(57,59,61); 
+color:whitesmoke;
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string>AND</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>OR</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>NOT</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QPushButton" name="CancelButton">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>320</y>
+     <width>91</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Cancel</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="ApplyButton">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>320</y>
+     <width>81</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Apply</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>0</y>
+     <width>191</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>150</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>16</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color:rgb(255,150,0);
+padding:10px;</string>
+   </property>
+   <property name="text">
+    <string>Advanced Search</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="ColumnComboBox">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>50</y>
+     <width>130</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>130</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox{
+background-color: rgb(57,59,61); 
+color:rgb(255,150,0);;
+border-radius: 2px;
+padding: 15px;
+}
+QComboBox:drop-down
+{
+border :0px;
+background:rgb(65,65,65);
+}
+QComboBox:drop-down:hover
+{
+background:rgb(85,85,85);
+}
+QComboBox:drop-down:pressed
+{
+background:rgb(105,105,105);
+}
+QListView{
+background-color: rgb(57,59,61); 
+color:whitesmoke;
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string>identifier</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>title</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>by</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>topics</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>collections</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>description</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>year</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>views</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>110</y>
+     <width>401</width>
+     <height>205</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="AddButton">
+   <property name="geometry">
+    <rect>
+     <x>500</x>
+     <y>140</y>
+     <width>81</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Add</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="DeleteButton">
+   <property name="geometry">
+    <rect>
+     <x>500</x>
+     <y>200</y>
+     <width>81</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>MS Shell Dlg 2</family>
+     <pointsize>10</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Delete</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
